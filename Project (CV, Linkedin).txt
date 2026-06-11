@@ -1,0 +1,10 @@
+AI Document Analyzer & Study Assistant
+Multimodal Document Processing: Developed an AI-driven parsing system that automatically structures and summarizes complex documents into four distinct comprehension views: detailed analyses, academic summaries, key takeaways, and conclusions.
+Hands-Free Podcast Narration Mode: Integrated an interactive audio summary generator featuring high-fidelity voice output with precise play, pause, and continuous resume functionality for auditory, on-the-go learning.
+Automated Assessment & Roadmap Engine: Built an intelligent study suite that automatically generates personalized practice quizzes, step-by-step explanations, and custom learning roadmaps directly from uploaded documents.
+Dual-Mode Interactive System: Designed a flexible dual-interface supporting both professional Analyzer and academic Student Modes, tailoring generated responses specifically to the selected operational context.
+
+Linkedin Post:
+As a student, I often struggled with long PDFs, lecture notes, and course materials. Reading everything manually was time-consuming, and turning information into study materials required even more effort.
+
+To solve this problem, I built an AI Document Analyzer that transforms documents into concise summaries, key insights, study guides, practice exams, and personalized learning roadmaps. It helps students learn more efficiently by turning complex documents into structured and easy-to-understand learning resources.

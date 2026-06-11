@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Platoury AI</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/src/styles/base.css">
+    <link rel="stylesheet" href="/src/styles/animations.css">
+    <link rel="stylesheet" href="/src/styles/components.css">
+    <link rel="stylesheet" href="/src/styles/pages.css">
+
+    <!-- CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <script>pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.worker.min.js';</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.5.1/mammoth.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <!-- Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo">
+          <div class="logo-icon"><i data-lucide="file-text"></i></div>
+          Platoury's AI
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#analyzer" class="nav-link">Analyzer</a></li>
+          <li><a href="#student" class="nav-link">Student Mode</a></li>
+        </ul>
+        <button class="menu-toggle" id="mobile-menu-btn">☰</button>
+      </div>
+    </nav>
+
+    <!-- Main Content injected here -->
+    <main id="app-root" class="page-enter"></main>
+
+    <footer class="footer">
+      <div class="footer-simple-content">
+        <h3 class="footer-simple-title">Platoury's AI</h3>
+        <div class="footer-simple-links">
+          <a href="#home">Home</a>
+          <a href="#analyzer">Analyzer</a>
+          <a href="#student">Student Mode</a>
+          <a href="#how-it-works">How It Works</a>
+        </div>
+        <p class="footer-simple-copy">© 2026 Platoury's AI - All Rights Reserved - Built for Everyone</p>
+      </div>
+    </footer>
+
+    <!-- Entry Point -->
+    <script type="module" src="/src/js/app.js"></script>
+  </body>
+</html>
+

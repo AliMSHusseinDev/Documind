@@ -1,0 +1,6 @@
+{
+  "name": "Platoury AI",
+  "description": "Multi-page AI Document Analyzer using pure vanilla JS and MVC architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
